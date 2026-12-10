@@ -2,6 +2,7 @@ import json, urllib.request
 import streamlit as st
 
 st.set_page_config(page_title="NeoShield AI", layout="centered")
+st.markdown('<meta name="google-site-verification" content="a85qFd4uO3SeFhWrvVKTFbNoj3eO6nTzik0-lxxthYI" />', unsafe_allow_html=True)
 st.title("NeoShield AI")
 
 API_NYCKEL = st.secrets.get("GROQ_API_KEY", "")
